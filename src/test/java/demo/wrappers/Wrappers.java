@@ -27,6 +27,7 @@ public class Wrappers {
         if (!driver.getCurrentUrl().equals(url)) {
             driver.get(url);
         }
+        System.out.println("Opened successfully the URL: "+url);
     }
     public void verifyFormOpened(ChromeDriver driver) {
 
@@ -64,6 +65,7 @@ public class Wrappers {
                 break;
             }
         }
+        Thread.sleep(2000);
     }
 
     public void fillCheckBoxGForm(ChromeDriver driver) throws InterruptedException {
@@ -82,7 +84,8 @@ public class Wrappers {
                 textValue.click();
                 break;
             }
-        } 
+        }
+        Thread.sleep(2000);
     }
 
     public void fillDropdownGForm(ChromeDriver driver) throws InterruptedException {
@@ -98,6 +101,7 @@ public class Wrappers {
                 break;
             }
         }
+        Thread.sleep(2000);
     }
 
     public void fillDateGForm(ChromeDriver driver) throws InterruptedException {
