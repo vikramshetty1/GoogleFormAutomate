@@ -1,5 +1,7 @@
 package demo;
 
+import demo.wrappers.Wrappers;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeDriverService;
@@ -12,11 +14,18 @@ import org.testng.annotations.Test;
 
 import java.util.logging.Level;
 // import io.github.bonigarcia.wdm.WebDriverManager;
-import demo.wrappers.Wrappers;
 
 public class TestCases {
     ChromeDriver driver;
 
+    @Test
+    public void testCase01() throws InterruptedException
+    {
+        Wrappers wrappers = new Wrappers();
+        wrappers.openForm(driver);
+        wrappers.verifyFormOpened(driver);
+        wrappers.fillTheGForm(driver);
+    }
     /*
      * TODO: Write your tests here with testng @Test annotation. 
      * Follow `testCase01` `testCase02`... format or what is provided in instructions
