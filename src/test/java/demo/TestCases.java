@@ -21,10 +21,30 @@ public class TestCases {
     @Test
     public void testCase01() throws InterruptedException
     {
+        System.out.println("Starting execution of Test Case 01");
         Wrappers wrappers = new Wrappers();
         wrappers.openForm(driver);
+        System.out.println("Opened the correct URL");
         wrappers.verifyFormOpened(driver);
-        wrappers.fillTheGForm(driver);
+        System.out.println("Verified correct form was opened");
+        wrappers.fillNameGForm(driver);
+        System.out.println("Name filled successfully");
+        wrappers.fillAutomateReasonGForm(driver);
+        System.out.println("Reason filled successfully");
+        wrappers.fillExpGForm(driver);
+        System.out.println("radio button successful");
+        wrappers.fillCheckBoxGForm(driver);
+        System.out.println("checkbox successful");
+        wrappers.fillDropdownGForm(driver);
+        System.out.println("dropdown successful");
+        wrappers.fillDateGForm(driver);
+        System.out.println("Date successfully Entered");
+        wrappers.fillTimeGForm(driver);
+        System.out.println("time successsfully entered");
+        wrappers.submitGForm(driver);
+        System.out.println("Form successfully submitted");
+        wrappers.verifyGFormSubmitted(driver);
+        System.out.println("Form submission successfully verified");
     }
     /*
      * TODO: Write your tests here with testng @Test annotation. 
